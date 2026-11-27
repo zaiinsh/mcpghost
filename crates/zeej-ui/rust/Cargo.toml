@@ -1,0 +1,15 @@
+[package]
+name = "zeej-ui"
+version = "0.1.0"
+edition = "2021"
+description = "Shared Tauri command logic for the ZEEJ tools (MCPGhost, AgentHound, CorpusRoot): project open/save, evidence-pack export, report render. Pure Rust, no webview dependency."
+license = "MIT"
+
+[lib]
+name = "zeej_ui"
+crate-type = ["rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

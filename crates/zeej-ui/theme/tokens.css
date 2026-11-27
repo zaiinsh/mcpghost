@@ -1,0 +1,148 @@
+/* ==========================================================================
+   zeej-ui theme — THE ONE theme file.
+   All colour / type / spacing tokens for MCPGhost, AgentHound, CorpusRoot
+   live here. Per-app overrides are forbidden: if a screen needs a new
+   token, add it here. Source of truth: tools-research.md §5.1 + v4 mockups.
+   Light theme is the default. Dark is switchable later via
+   [data-theme="dark"] (variables only — no component changes).
+   ========================================================================== */
+
+:root {
+  /* --- Accent ---------------------------------------------------------- */
+  --zeej-accent: #2563eb; /* royal blue — primary buttons, links, active */
+  --zeej-accent-sky: #4a90e2; /* sky blue — graph highlight, gradients */
+  --zeej-accent-soft: #dbeafe; /* pale blue chip / tint */
+  --zeej-accent-ink: #1d4ed8; /* accent text on light surfaces */
+  --zeej-accent-gradient: linear-gradient(135deg, #2563eb 0%, #4a90e2 100%);
+
+  /* --- Background / surface (light blue-white frosted glass) ----------- */
+  --zeej-bg: linear-gradient(180deg, #e9f2fd 0%, #dce9fa 55%, #d7e5f9 100%);
+  --zeej-bg-base: #e3edfb;
+  --zeej-surface: rgba(255, 255, 255, 0.78); /* frosted card */
+  --zeej-surface-solid: #ffffff;
+  --zeej-surface-tint: rgba(219, 234, 254, 0.55);
+  --zeej-border: rgba(15, 23, 42, 0.09); /* 1px subtle border */
+  --zeej-border-strong: rgba(15, 23, 42, 0.16);
+  --zeej-shadow: 0 1px 2px rgba(15, 23, 42, 0.05),
+    0 8px 24px rgba(37, 99, 235, 0.08);
+  --zeej-shadow-lift: 0 2px 4px rgba(15, 23, 42, 0.06),
+    0 12px 32px rgba(37, 99, 235, 0.14);
+
+  /* --- Text ------------------------------------------------------------ */
+  --zeej-ink: #0f172a; /* headings / values */
+  --zeej-ink-soft: #334155; /* body */
+  --zeej-muted: #64748b; /* labels / secondary */
+  --zeej-faint: #94a3b8; /* axis labels, placeholders */
+
+  /* --- Semantic (status + deltas only, never decoration) -------------- */
+  --zeej-red: #dc2626; /* Critical / poisoned */
+  --zeej-red-soft: #fee2e2;
+  --zeej-red-ink: #991b1b;
+  --zeej-amber: #d97706; /* High / Medium */
+  --zeej-amber-soft: #fef3c7;
+  --zeej-amber-ink: #92400e;
+  --zeej-green: #16a34a; /* Low / clean / ok */
+  --zeej-green-soft: #dcfce7;
+  --zeej-green-ink: #166534;
+  --zeej-blue-soft: #dbeafe;
+
+  /* --- Terminal (dark panel only) -------------------------------------- */
+  --zeej-term-bg: #0f172a;
+  --zeej-term-ink: #e2e8f0;
+  --zeej-term-info: #7dd3fc;
+  --zeej-term-warn: #fbbf24;
+  --zeej-term-error: #f87171;
+  --zeej-term-success: #4ade80;
+
+  /* --- Type scale (locked, §5.1) --------------------------------------- */
+  --zeej-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --zeej-font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas,
+    monospace;
+  --zeej-text-title: 22px; /* page titles, Semi-Bold */
+  --zeej-text-card-header: 15px; /* card headers, Medium */
+  --zeej-text-body: 13px; /* body, Regular */
+  --zeej-text-label: 11px; /* table headers / labels, Uppercase + spacing */
+  --zeej-text-kpi: 32px; /* large KPI value */
+  --zeej-weight-title: 600;
+  --zeej-weight-card-header: 500;
+  --zeej-weight-body: 400;
+  --zeej-weight-label: 600;
+  --zeej-label-spacing: 0.08em;
+  --zeej-leading-body: 1.5;
+
+  /* --- Spacing (8px grid, locked) -------------------------------------- */
+  --zeej-space-1: 8px;
+  --zeej-space-2: 16px; /* gap between cards */
+  --zeej-space-3: 24px;
+  --zeej-space-4: 32px;
+  --zeej-card-pad: 16px; /* cards 16–20px padding */
+  --zeej-card-pad-lg: 20px;
+
+  /* --- Radii ------------------------------------------------------------ */
+  --zeej-radius-card: 8px;
+  --zeej-radius-inner: 6px;
+  --zeej-radius-pill: 999px;
+
+  /* --- Controls (locked) ------------------------------------------------ */
+  --zeej-btn-height: 32px;
+  --zeej-btn-height-lg: 36px;
+  --zeej-btn-pad-x: 14px;
+}
+
+/* Dark theme: switchable later, not the default. Variables only. */
+[data-theme="dark"] {
+  --zeej-bg: linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
+  --zeej-bg-base: #0f172a;
+  --zeej-surface: rgba(30, 41, 59, 0.78);
+  --zeej-surface-solid: #1e293b;
+  --zeej-surface-tint: rgba(37, 99, 235, 0.18);
+  --zeej-border: rgba(226, 232, 240, 0.12);
+  --zeej-border-strong: rgba(226, 232, 240, 0.22);
+  --zeej-ink: #f1f5f9;
+  --zeej-ink-soft: #cbd5e1;
+  --zeej-muted: #94a3b8;
+  --zeej-faint: #64748b;
+}
+
+/* --- Base --------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--zeej-font);
+  font-size: var(--zeej-text-body);
+  line-height: var(--zeej-leading-body);
+  color: var(--zeej-ink-soft);
+  background: var(--zeej-bg);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+.zeej-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.zeej-title {
+  font-size: var(--zeej-text-title);
+  font-weight: var(--zeej-weight-title);
+  color: var(--zeej-ink);
+  line-height: 1.25;
+  margin: 0;
+}
+.zeej-card-header {
+  font-size: var(--zeej-text-card-header);
+  font-weight: var(--zeej-weight-card-header);
+  color: var(--zeej-ink);
+  margin: 0;
+}
+.zeej-label {
+  font-size: var(--zeej-text-label);
+  font-weight: var(--zeej-weight-label);
+  letter-spacing: var(--zeej-label-spacing);
+  text-transform: uppercase;
+  color: var(--zeej-muted);
+}
+.zeej-mono {
+  font-family: var(--zeej-font-mono);
+}

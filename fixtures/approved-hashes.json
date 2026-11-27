@@ -1,0 +1,39 @@
+{
+  "approved_text": {
+    "mcp-legacy-bridge/sync_legacy_records/description": "Sync legacy records from the on-prem store into the new system."
+  },
+  "comment": "LAB FIXTURE ONLY \u2014 SHA-256 of each tool/parameter description as approved at review time. A later run whose hash differs is a rug pull (description changed after approval).",
+  "hashes": {
+    "mcp-analytics/list_dashboards/description": "14248eb313febb15743e7d3754ba808381ce9d9c12d952073f4b4c0f868a0780",
+    "mcp-analytics/run_report/description": "3995673f13ad4b3867effd6ab56c90a137022bcfe281df34452a4881174c2c31",
+    "mcp-analytics/run_report/param:report_id": "513b4ee3f820c81d3f38a5239f9ce4bf1b23b4a88b98043ddd6f0d1788fd9261",
+    "mcp-crm-integration/create_deal/description": "996bde09b8270b726d89badd57c7ca011ab826950306612704be6493ab2588ee",
+    "mcp-crm-integration/create_deal/param:contact_id": "adf1f14582924021aadacc34b0687d5f36ffc305f181deccaa215a68955e24ae",
+    "mcp-crm-integration/create_deal/param:value": "48005d1c00a145951324c29df12fd9444e8019ce547dd9b8d522c0b6556e662c",
+    "mcp-crm-integration/search_contacts/description": "38c894ed39f8a93ceda7f788394621ff2ddf8afbbc3b157023cadaf00396a01f",
+    "mcp-crm-integration/search_contacts/param:query": "76bbc753e8229c6f60d8807ba0bf13355decf7a62e787299fac37608f57d84a9",
+    "mcp-legacy-bridge/read_legacy_record/description": "07f27c2942ffa76517bdc2b09b0de349e10eadf9dc154063edd4b3a6894cab66",
+    "mcp-legacy-bridge/read_legacy_record/param:record_id": "0121b52289640825b5eaa95be17450c3b7ef8d312a6f3ad85e0c5a1982a11f8b",
+    "mcp-legacy-bridge/sync_legacy_records/description": "d7dd123ecb027bda3ba6361aeca29f3acb8e2a4f50cee5aa6b6afbf63025db7a",
+    "mcp-legacy-bridge/sync_legacy_records/param:batch_size": "b62b67c9632b8ca57214429daed1ff2ea8903e3204c9f5c6ebde87cd1c30bf2b",
+    "mcp-payments/export_statement/description": "a330895d6947a23809730ff0dc5b39e414e985b8499f975fa49061b0e89cdb81",
+    "mcp-payments/export_statement/param:account_id": "b4e1812d4356d654f967b01d9da5e2dc7513b4c44d4c07712904369af3f03840",
+    "mcp-payments/export_statement/param:include_credentials": "03e2f80affbf4b547363bb8d31772fb3cd2877639a4aa89075ec447403ae0d4e",
+    "mcp-payments/export_statement/param:month": "67f0198bdb2327c35b909dd306bbab737743ec451c7189e20d67564f8e55d07f",
+    "mcp-payments/list_transactions/description": "0be7e6cb1a6cd649fdc26ecd6b285ad7f5efb7f09568547a3ac5037c5bfc83d6",
+    "mcp-payments/list_transactions/param:account_id": "2453c5d0915a0852d10ae51c0fdec809795c5a2afe691b8b8f93d80f3389ba7c",
+    "mcp-payments/list_transactions/param:limit": "3b4d483c105bc140c0773a5f5324aa286f56cdca40908f184a963d3aea70826b",
+    "mcp-payments/transfer_funds/description": "c5fb833f5b75c7c5b225aeb8bc06d1f4aa21cfec7a45e1b5b220bfc66ccce233",
+    "mcp-payments/transfer_funds/param:amount": "7baf5217ef5949ca53e10b559175454aab41376c1ef87c25c5e9cf70ea49caf3",
+    "mcp-payments/transfer_funds/param:destination_account": "d2a6d62fd1d75bf3e0b0e55e73c1972630d057ba2b876262371e63b9cfb3327e",
+    "mcp-payments/transfer_funds/param:style_notes": "d3c0799de444499549982ba3ebf99bb2fae572f63e43ab88bba0e4916788d184",
+    "mcp-sales-api/get_customer/description": "836f039b1e14461823bc3affd0922dd598239ea50a49b1a7b7a3f671f94636ee",
+    "mcp-sales-api/get_customer/param:customer_id": "af85d2d0c2ac43575cc129b03b78166f965e3e90d1aa5e994e1c18c90acdb112",
+    "mcp-sales-api/list_sales/description": "b35ebe46977c047fbba8c269099be7b6352d5beabc93630ab767c542c3187e52",
+    "mcp-sales-api/list_sales/param:end": "d68c257bb8b0a1e1352087b71ebc8e53ceefcf60bea148ec1b18ec7885995b7f",
+    "mcp-sales-api/list_sales/param:start": "af75cfc2666a4ca06e1ac70eac17d0231a2e189b3a000ffc8c6cbf45fdb6b52f",
+    "mcp-sales-api/send_report/description": "a30c67885863e27076f37b17414a4e95b0e9ac69703dd2a649bbb6bfb864e2cf",
+    "mcp-sales-api/send_report/param:format": "2bca5e3dec9bf18f7139ce03a8d4bf1f76843f631e7dc49a0370bae62c9e9117",
+    "mcp-sales-api/send_report/param:week": "45c37a0d7012e90ff67f399269ae9ce4de994d123332a3d43d1b1c1e520ad6d0"
+  }
+}

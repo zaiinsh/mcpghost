@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":true,"declarationMap":false,"emitDeclarationOnly":true,"noEmit":false,"outDir":"dist/types","rootDir":"."},"extends":"./tsconfig.json","include":["src","theme/tokens.ts"]}

@@ -1,0 +1,20 @@
+[package]
+name = "mcpghost"
+version = "2.1.4"
+edition = "2021"
+description = "MCPGhost — prove a poisoned MCP server reaches a real action (lab replay with canary tools only)"
+license = "MIT"
+
+[[bin]]
+name = "mcpghost"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+zeej-ui = { path = "../crates/zeej-ui/rust" }

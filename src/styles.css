@@ -1,0 +1,135 @@
+/* MCPGhost app-specific layout. Tokens come from @zeej/ui — no colour,
+   type-scale, or spacing overrides live here, only layout. */
+
+.mg-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--zeej-space-2);
+  min-width: 0;
+}
+
+.mg-count {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--zeej-accent-ink);
+  background: var(--zeej-accent-soft);
+  border-radius: var(--zeej-radius-pill);
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+
+.mg-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: var(--zeej-label-spacing);
+  text-transform: uppercase;
+  color: var(--zeej-muted);
+  padding: 12px 0 4px;
+}
+
+.mg-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.mg-note {
+  font-size: 12px;
+  color: var(--zeej-muted);
+  margin: 10px 0 0;
+}
+
+.mg-mono {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: var(--zeej-muted);
+  overflow-wrap: anywhere;
+  margin: 8px 0 0;
+}
+
+.mg-big-score {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mg-big-num {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--zeej-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-big-den {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--zeej-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-sub {
+  font-size: 13px;
+  color: var(--zeej-muted);
+  margin-top: 6px;
+}
+
+.mg-stage-detail {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--zeej-border);
+}
+
+.mg-poison-text {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--zeej-ink);
+  background: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.25);
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 8px 0 0;
+}
+
+.mg-bar-row {
+  display: grid;
+  grid-template-columns: 8px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0 0;
+}
+
+.mg-bar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.mg-bar-label {
+  font-size: 13px;
+  color: var(--zeej-ink);
+}
+
+.mg-bar-num {
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-bar-track {
+  grid-column: 1 / -1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--zeej-border);
+  overflow: hidden;
+}
+
+.mg-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+}
