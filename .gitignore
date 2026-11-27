@@ -1,0 +1,9 @@
+node_modules/
+/dist/
+target/
+src-tauri/target/
+.env
+*.log
+*.zip
+.vite
+*.local
